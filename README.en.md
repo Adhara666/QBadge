@@ -87,9 +87,9 @@ Edit → Settings → QBadge:
 - Hover a tag to see full category names, quartiles, and ranks; JCR tags list all category quartiles for the journal
 
 <p align="center">
-  <img src="docs/images/cas-tooltip.png" alt="CAS partition tooltip" width="30%">
-  <img src="docs/images/cug-tooltip.png" alt="University partition tooltip" width="30%">
-  <img src="docs/images/jcr-tooltip.png" alt="JCR category quartile tooltip" width="30%">
+  <img src="docs/images/cas-tooltip.png" alt="CAS partition tooltip" height="190">
+  <img src="docs/images/cug-tooltip.png" alt="University partition tooltip" height="190">
+  <img src="docs/images/jcr-tooltip.png" alt="JCR category quartile tooltip" height="190">
 </p>
 
 ## Colors
@@ -163,12 +163,12 @@ Edit → Settings → QBadge:
     <tr>
       <td align="center" valign="middle">Clarivate Journal Citation Reports</td>
       <td align="center" valign="middle">2025</td>
-      <td align="center" valign="middle">22,643 journals, 254 categories, 32,215 journal-category records</td>
+      <td align="center" valign="middle">22,643 journals<br>254 categories<br>32,215 journal-category records</td>
     </tr>
     <tr>
-      <td align="center" valign="middle">CUG journal catalog</td>
+      <td align="center" valign="middle">China University of Geosciences (Wuhan)<br>journal catalog</td>
       <td align="center" valign="middle">2023</td>
-      <td align="center" valign="middle">9,922 journals, 38 disciplines</td>
+      <td align="center" valign="middle">9,922 journals<br>38 disciplines</td>
     </tr>
   </tbody>
 </table>

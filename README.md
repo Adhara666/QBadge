@@ -87,9 +87,9 @@
 - 鼠标停在标签上时，会显示完整学科名、分区、排名；JCR 标签会列出该刊所有学科分区
 
 <p align="center">
-  <img src="docs/images/cas-tooltip.png" alt="中科院分区悬浮提示" width="30%">
-  <img src="docs/images/cug-tooltip.png" alt="高校分区悬浮提示" width="30%">
-  <img src="docs/images/jcr-tooltip.png" alt="JCR 分区悬浮提示" width="30%">
+  <img src="docs/images/cas-tooltip.png" alt="中科院分区悬浮提示" height="190">
+  <img src="docs/images/cug-tooltip.png" alt="高校分区悬浮提示" height="190">
+  <img src="docs/images/jcr-tooltip.png" alt="JCR 分区悬浮提示" height="190">
 </p>
 
 ## 配色
@@ -163,12 +163,12 @@
     <tr>
       <td align="center" valign="middle">Clarivate Journal Citation Reports</td>
       <td align="center" valign="middle">2025</td>
-      <td align="center" valign="middle">22,643 本期刊，254 个学科，32,215 条期刊—学科记录</td>
+      <td align="center" valign="middle">22,643 本期刊<br>254 个学科<br>32,215 条期刊—学科记录</td>
     </tr>
     <tr>
-      <td align="center" valign="middle">中国地质大学（武汉）期刊分类目录</td>
+      <td align="center" valign="middle">中国地质大学（武汉）<br>期刊分类目录</td>
       <td align="center" valign="middle">2023</td>
-      <td align="center" valign="middle">9,922 本期刊，38 个学科</td>
+      <td align="center" valign="middle">9,922 本期刊<br>38 个学科</td>
     </tr>
   </tbody>
 </table>
